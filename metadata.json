@@ -1,0 +1,8 @@
+{
+  "name": "Screen Fix Studio",
+  "description": "A tactile 2D smartphone screen repair mini-game: clear broken glass shards and smooth out a fresh tempered glass protector.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
